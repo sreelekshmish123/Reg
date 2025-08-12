@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PSC Exam Registration Form</title>
+</head>
+<body>
+  <h2>PSC Exam Registration Form</h2>
+
+  <form action="/submit_registration">
+    
+    <!-- Name -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" required><br><br>
+
+    <!-- Date of Birth -->
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob" required><br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male" required> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other<br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <!-- Phone -->
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required><br><br>
+
+    
+    <!-- Address -->
+    
+    <label for="address">Address:</label><br>
+    <input type="text" id="address" name="address" required><br><br>
+
+
+    <label for="fname">Father's Name :</label>
+        <input type="text" name="fname" id="fname" required>
+        
+        <br><br>
+
+        <label for="mname">Mother's Name :</label>
+        <input type="text" name="mname" id="mname" required>
+
+        <br><br>
+
+        <label for="religion">Religion :</label>
+        <select name="religion" id="religion" required>
+            <option disabled selected></option>
+            <option value="opt1">Hindu</option>
+            <option value="opt2">Islam</option>
+            <option value="opt3">Christian</option>
+            <option value="opt4">Other</option>
+            <option value="opt5">No religion</option>
+        </select>
+
+        <br><br>
+
+        <label for="cast">Caste :</label>
+        <input type="text" list="cast" required>
+        <datalist id="cast">
+            <option value="Scheduled Castes"></option>
+            <option value="Scheduled Tribes"></option>
+            <option value="Other Backward Classes (OBC)"></option>
+            <option value="Forward Caste"></option>
+            <option value="Viswakarma"></option>
+            <option value="Ezhava"></option>
+            <option value="Nadar"></option>
+            <option value="Dheevara"></option>
+            <option value="Muslim"></option>
+            <option value="Latin Catholics"></option>
+            <option value="Anglo Indians"></option>
+            <option value="No Caste"></option>
+            <option value="No Religion"></option>
+        </datalist>
+
+        <br><br>
+
+        <label for="idproof">ID Proof :</label>
+         <select name="idproof" id="idproof" required>
+            <option disabled selected></option>
+            <option value="opt1">AADHAR</option>
+            <option value="opt2">Account No.of Nationised/Scheduled Bank</option>
+            <option value="opt3">Conductor License</option>
+            <option value="opt4">Driving Licence</option>
+            <option value="opt5">PAN card</option>
+            <option value="opt6">ID for Central Employees</option>
+            <option value="opt7">Passport</option>
+            <option value="opt8">Vote Identity card</option>
+            <option value="opt59">PEN for State Employees</option>
+        </select>
+
+        <br><br>
+
+        <label for="idnum">ID Proof Details :</label>
+        <input type="text" name="idnum" id="idnum" required>
+        <br><br>
+
+    
+    <!-- Address -->
+    <!-- <label for="address">Address:</label><br>
+    <textarea id="address" name="address" rows="4" cols="40" required></textarea><br><br> -->
+
+    <!-- District with Datalist -->
+    <label for="district">District:</label><br>
+    <input list="districts" id="district" name="district" required>
+    <datalist id="districts">
+      <option value="Thiruvananthapuram">
+      <option value="Kollam">
+      <option value="Pathanamthitta">
+      <option value="Alappuzha">
+      <option value="Kottayam">
+      <option value="Idukki">
+      <option value="Ernakulam">
+      <option value="Thrissur">
+      <option value="Palakkad">
+      <option value="Malappuram">
+      <option value="Kozhikode">
+      <option value="Wayanad">
+      <option value="Kannur">
+      <option value="Kasaragod">
+    </datalist><br><br>
+
+    <!-- Exam Name -->
+    <label for="exam">Select Exam:</label><br>
+    <select id="exam" name="exam" required>
+      <option value="">--Select--</option>
+      <option value="ldc">LDC</option>
+      <option value="vfa">Village Field Assistant</option>
+      <option value="pc">Police Constable</option>
+    </select><br><br>
+
+    <!-- Exam Center -->
+    <label for="center">Preferred Exam Center:</label><br>
+    <input type="text" id="center" name="center" required><br><br>
+
+    <!-- Declaration -->
+    <input type="checkbox" id="declaration" name="declaration" required>
+    <label for="declaration">I confirm all details are correct.</label><br><br>
+
+    <!-- Submit -->
+    <input type="submit" value="Register">
+    <!-- <input type="reset" value="Clear"> -->
+
+  </form>
+</body>
+</html>
